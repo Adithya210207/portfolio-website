@@ -324,7 +324,7 @@ window.DATA = {
       art: 'layers', title: 'Ryuu v1 models', preview: 'img/preview/models.jpg', kind: 'Six open models',
       desc: 'The five sisters from TQQ Chatbox and Serene from Serene Mind AI, published on Hugging Face so that anyone can download them and run them offline.',
       facts: ['Ichika, Nino, Miku, Yotsuba, Itsuki and Serene ryuu_v1', 'Llama-3 8B, merged and exported as 8.5 GB Q8_0 GGUF files', 'Each ships with its own Modelfile for Ollama'],
-      shots: [['img/work/models-hub.jpg', 'My Hugging Face page with the ryuu_v1 models'], ['img/work/models-miku.jpg', 'The Miku_ryuu_v1 model card on Hugging Face']],
+      shots: [['img/work/models-hub.jpg', 'My Hugging Face page with all six ryuu_v1 models'], ['img/work/models-miku.jpg', 'The Miku_ryuu_v1 model card on Hugging Face']],
       stack: 'Hugging Face · GGUF · Ollama',
       links: [['Open the model hub', 'https://huggingface.co/Adithya210207-Ryuu']]
     }
