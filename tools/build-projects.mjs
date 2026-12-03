@@ -31,7 +31,7 @@ function page(w, n) {
   const ld = [
     isSite
       ? { '@context': 'https://schema.org', '@type': 'WebSite', name: 'KCT AICTE IDEA Lab', url: 'https://idealab.kct.ac.in/',
-          description: w.page.desc, image: img, creator: PERSON, maintainer: PERSON }
+          description: w.page.desc, image: img, contributor: PERSON, maintainer: PERSON }
       : { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: w.title, url,
           description: w.page.desc, image: img, applicationCategory: w.slug === 'pawfinder' ? 'WebApplication' : 'DeveloperApplication',
           author: PERSON, ...(github || live ? { sameAs: [github, live].filter(Boolean) } : {}),

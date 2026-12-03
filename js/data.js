@@ -138,19 +138,20 @@ window.DATA = {
     {
       slug: "kct-idea-lab", page: {
         noindex: true,   // kept off search engines at the user's request
-        title: "KCT IDEA Lab website (idealab.kct.ac.in) — built by Adithya V",
-        desc: "The official website of the AICTE IDEA Lab at Kumaraguru College of Technology (KCT), Coimbatore, designed, built and maintained solo by Adithya V.",
+        title: "KCT IDEA Lab website (idealab.kct.ac.in) — redesigned solo by Adithya V",
+        desc: "The official website of the AICTE IDEA Lab at Kumaraguru College of Technology (KCT), Coimbatore. Adithya V single-handedly redesigned a basic existing site, adding new pages and features across the front end, back end and dashboards.",
         about: [
-          "idealab.kct.ac.in is the official website of the AICTE IDEA Lab at Kumaraguru College of Technology, Coimbatore. I designed it, built it and keep it running on my own, starting in my third semester.",
+          "idealab.kct.ac.in is the official website of the AICTE IDEA Lab at Kumaraguru College of Technology, Coimbatore. When I took it on in my third semester, it was a basic, bare-bones site: plain to look at, more of a model than a working tool, and short on features.",
+          "On my own, I redesigned its interface and reworked the logic behind it, added new pages and a long list of new features, and worked across the front end, the back end and every one of its dashboards. I keep it running and handle its support.",
           "The site's hackathon portal ran the Smart City Hackathon 2026 with IEEE Smart Cities, from 8 August to 13 October, which I helped conduct as its software builder and support."
         ],
         related: ["pawfinder","automobile-lab"]
       },
-      art: 'window', title: 'KCT IDEA Lab website', preview: 'img/preview/idealab.jpg', kind: 'College website, built solo',
-      desc: 'The official website of my college\'s AICTE IDEA Lab. I designed it, built it and keep it running on my own, including the hackathon portal behind the Smart City Hackathon 2026, which I helped conduct as its software builder.',
-      facts: ['Designed, built and maintained alone in semester three', 'A hackathon portal for problem statements, guidelines, team registration and submissions', 'Smart City Hackathon 2026, run with IEEE Smart Cities from 8 August to 13 October'],
-      shots: [['img/work/idealab-home.jpg', 'The KCT AICTE IDEA Lab home page'], ['img/work/idealab-hackathon.jpg', 'A hackathon page on the IDEA Lab website I built']],
-      stack: 'Web design · Front end · Deployment · Support',
+      art: 'window', title: 'KCT IDEA Lab website', preview: 'img/preview/idealab.jpg', kind: 'College website, redesigned solo',
+      desc: 'The official website of my college\'s AICTE IDEA Lab. It began as a basic, bare-bones site; on my own, I redesigned its interface and logic, added new pages and many new features, and worked across the front end, back end and every dashboard. I also helped conduct the Smart City Hackathon 2026 on it as its software builder.',
+      facts: ['Redesigned a basic existing site on my own, interface and logic', 'New pages and many new features, front end, back end and every dashboard', 'Smart City Hackathon 2026, run with IEEE Smart Cities from 8 August to 13 October'],
+      shots: [['img/work/idealab-home.jpg', 'The KCT AICTE IDEA Lab home page'], ['img/work/idealab-hackathon.jpg', 'A hackathon page on the IDEA Lab website']],
+      stack: 'UI design · Front end · Back end · Dashboards · Support',
       links: [['Visit the site', 'https://idealab.kct.ac.in/']]
     },
     {
@@ -375,7 +376,7 @@ window.DATA = {
   }),
 
   journey: [
-    ['Now', 'A one-person web team at the KCT IDEA Lab', 'In my third semester I designed, built and now maintain idealab.kct.ac.in on my own and handle its support.'],
+    ['Now', 'Redesigning the KCT IDEA Lab website', 'In my third semester I took on idealab.kct.ac.in, then a basic site, and redesigned it on my own: a new interface and logic, new pages and features, across the front end, back end and dashboards. I keep it running and handle its support.'],
     ['2026', 'Smart City Hackathon 2026', 'Helped conduct the IDEA Lab and IEEE Smart Cities hackathon on local urban challenges, from 8 August to 13 October, as its software builder, running the portal for problem statements, team registrations and submissions.'],
     ['2026', 'Serene Mind AI and a sixth model', 'Fine-tuned Serene_ryuu_v1 to answer students calmly in English or Tanglish, with a safety judge on every reply, and shipped it in an offline wellness app.'],
     ['2026', 'Five fine-tuned models and TQQ Chatbox', 'Built datasets from every episode\'s subtitles plus hand-written chats, fine-tuned five Llama-3 8B models with QLoRA on Google Colab, and published them on Hugging Face inside an offline JavaFX app.'],
