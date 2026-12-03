@@ -150,7 +150,7 @@ window.DATA = {
       art: 'window', title: 'KCT IDEA Lab website', preview: 'img/preview/idealab.jpg', kind: 'College website, independent redesign',
       desc: 'The official website of my college\'s AICTE IDEA Lab. I independently redesigned the existing site end to end, rebuilding its interface and application logic, adding new pages and features, and developing across the front end, back end and administrative dashboards. I also helped conduct the Smart City Hackathon 2026 on the platform as its software developer.',
       facts: ['Independent end-to-end redesign of the existing site, from interface to application logic', 'New pages and features across the front end, back end and administrative dashboards', 'Smart City Hackathon 2026, run with IEEE Smart Cities from 8 August to 13 October'],
-      shots: [['img/work/idealab-home.jpg', 'The KCT AICTE IDEA Lab home page'], ['img/work/idealab-hackathon.jpg', 'A hackathon page on the IDEA Lab website']],
+      shots: [['img/work/idealab-home.jpg', 'The KCT AICTE IDEA Lab home page'], ['img/work/idealab-hackathon.jpg', 'The Smart City Hackathon 2026 page on the IDEA Lab website']],
       stack: 'UI/UX design · Front-end development · Back-end development · Admin dashboards · Maintenance',
       links: [['Visit the site', 'https://idealab.kct.ac.in/']]
     },
