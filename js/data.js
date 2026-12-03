@@ -138,6 +138,10 @@ window.DATA = {
     {
       slug: "kct-idea-lab", page: {
         noindex: true,   // kept off search engines at the user's request
+        lead: [
+          "The official website of my college's AICTE IDEA Lab, which I independently redesigned end to end in my third semester.",
+          "In the same semester, I was the sole software developer for the Smart City Hackathon 2026, run on the platform."
+        ],
         title: "KCT IDEA Lab website (idealab.kct.ac.in) — redesign and development by Adithya V",
         desc: "The official website of the AICTE IDEA Lab at Kumaraguru College of Technology (KCT), Coimbatore. As a third-semester student, Adithya V independently redesigned the existing site, rebuilding its interface and application logic and adding new pages and features across the front end, back end and administrative dashboards.",
         about: [

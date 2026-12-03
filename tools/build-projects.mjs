@@ -87,7 +87,7 @@ ${ld.map(o => `<script type="application/ld+json">${json(o)}</script>`).join('\n
   <header class="pp-head">
     <p class="label">${String(n).padStart(2, '0')} · ${esc(w.kind)}</p>
     <h1>${esc(w.title)}</h1>
-    <p class="pp-lead">${esc(w.desc)}</p>
+${(w.page.lead || [w.desc]).map(l => `    <p class="pp-lead">${esc(l)}</p>`).join('\n')}
     <p class="pp-by">Built by <a href="../../">Adithya V</a>, computer science student at KCT, Coimbatore.</p>
     <div class="pp-links">${w.links.map(([t, u], i) => `<a class="${i ? 'pp-link' : 'pp-btn'}" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <span aria-hidden="true">↗</span></a>`).join('')}</div>
   </header>
