@@ -52,7 +52,7 @@ function page(w, n) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(w.page.title)}</title>
 <meta name="description" content="${esc(w.page.desc)}">
-<meta name="author" content="Adithya V">
+<meta name="author" content="Adithya V">${w.page.noindex ? '\n<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Adithya V">
@@ -142,7 +142,7 @@ for (const d of fs.readdirSync(path.join(ROOT, 'projects'), { withFileTypes: tru
   if (d.isDirectory() && !bySlug[d.name]) fs.rmSync(path.join(ROOT, 'projects', d.name), { recursive: true });
 }
 
-const urls = [['', '1.0'], ...work.map(w => [`projects/${w.slug}/`, '0.8']), ['resume.pdf', '0.5']];
+const urls = [['', '1.0'], ...work.filter(w => !w.page.noindex).map(w => [`projects/${w.slug}/`, '0.8']), ['resume.pdf', '0.5']];
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(([u, p]) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod><priority>${p}</priority></url>`).join('\n')}

@@ -137,6 +137,7 @@ window.DATA = {
     },
     {
       slug: "kct-idea-lab", page: {
+        noindex: true,   // kept off search engines at the user's request
         title: "KCT IDEA Lab website (idealab.kct.ac.in) — built by Adithya V",
         desc: "The official website of the AICTE IDEA Lab at Kumaraguru College of Technology (KCT), Coimbatore, designed, built and maintained solo by Adithya V.",
         about: [

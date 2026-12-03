@@ -16,14 +16,16 @@ const NEW = 'https://adithya210207.github.io/portfolio-website/';
 
 const ctx = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js/data.js'), 'utf8'), ctx);
-const slugs = ctx.window.DATA.work.filter(w => w.slug).map(w => w.slug);
+const work = ctx.window.DATA.work.filter(w => w.slug);
+const slugs = work.map(w => w.slug);
+const hidden = new Set(work.filter(w => w.page?.noindex).map(w => w.slug));
 
-const page = to => `<!doctype html>
+const page = (to, noindex = false) => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Adithya V — moved</title>
-<link rel="canonical" href="${to}">
+<link rel="canonical" href="${to}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
 <meta http-equiv="refresh" content="0; url=${to}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>location.replace(${JSON.stringify(to)} + location.hash)</script>
@@ -37,7 +39,7 @@ const write = (rel, text) => { const f = path.join(OUT, rel); fs.mkdirSync(path.
 
 write('index.html', page(NEW));
 write('resume.html', page(NEW + 'resume.html'));
-for (const s of slugs) write(`projects/${s}/index.html`, page(`${NEW}projects/${s}/`));
+for (const s of slugs) write(`projects/${s}/index.html`, page(`${NEW}projects/${s}/`, hidden.has(s)));
 
 // Anything else (old images, PDFs, mistyped links): GitHub Pages serves this for missing paths,
 // and it forwards to the same path on the new site.
