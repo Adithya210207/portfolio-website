@@ -139,17 +139,17 @@ window.DATA = {
       slug: "kct-idea-lab", page: {
         noindex: true,   // kept off search engines at the user's request
         title: "KCT IDEA Lab website (idealab.kct.ac.in) — redesign and development by Adithya V",
-        desc: "The official website of the AICTE IDEA Lab at Kumaraguru College of Technology (KCT), Coimbatore. Adithya V independently redesigned the existing site, rebuilding its interface and application logic and adding new pages and features across the front end, back end and administrative dashboards.",
+        desc: "The official website of the AICTE IDEA Lab at Kumaraguru College of Technology (KCT), Coimbatore. As a third-semester student, Adithya V independently redesigned the existing site, rebuilding its interface and application logic and adding new pages and features across the front end, back end and administrative dashboards.",
         about: [
-          "idealab.kct.ac.in is the official website of the AICTE IDEA Lab at Kumaraguru College of Technology, Coimbatore. In my third semester I took ownership of the existing site, which offered a limited, largely static experience with few functional features.",
+          "idealab.kct.ac.in is the official website of the AICTE IDEA Lab at Kumaraguru College of Technology, Coimbatore. While still in my third semester, I took ownership of the existing site, which offered a limited, largely static experience with few functional features.",
           "Working independently, I redesigned the user interface, re-engineered the application logic and introduced new pages and a broad set of new features, developing across the full stack: the front end, the back end and the administrative dashboards. I continue to maintain the platform and provide its technical support.",
-          "The platform's hackathon portal supported the Smart City Hackathon 2026, organised with IEEE Smart Cities from 8 August to 13 October, which I helped conduct in my third semester as its sole software developer and technical support."
+          "The platform's hackathon portal supported the Smart City Hackathon 2026, organised with IEEE Smart Cities from 8 August to 13 October, which I helped conduct, also in my third semester, as its sole software developer and technical support."
         ],
         related: ["pawfinder","automobile-lab"]
       },
-      art: 'window', title: 'KCT IDEA Lab website', preview: 'img/preview/idealab.jpg', kind: 'College website, independent redesign',
-      desc: 'The official website of my college\'s AICTE IDEA Lab. I independently redesigned the existing site end to end, rebuilding its interface and application logic, adding new pages and features, and developing across the front end, back end and administrative dashboards. I also helped conduct the Smart City Hackathon 2026 on the platform as its sole software developer.',
-      facts: ['Independent end-to-end redesign of the existing site, from interface to application logic', 'New pages and features across the front end, back end and administrative dashboards', 'Smart City Hackathon 2026, run with IEEE Smart Cities from 8 August to 13 October'],
+      art: 'window', title: 'KCT IDEA Lab website', preview: 'img/preview/idealab.jpg', kind: 'Independent redesign, third semester',
+      desc: 'The official website of my college\'s AICTE IDEA Lab. While still in my third semester, I independently redesigned the existing site end to end, rebuilding its interface and application logic, adding new pages and features, and developing across the front end, back end and administrative dashboards. In the same semester, I helped conduct the Smart City Hackathon 2026 on the platform as its sole software developer.',
+      facts: ['Independent end-to-end redesign in my third semester, from interface to application logic', 'New pages and features across the front end, back end and administrative dashboards', 'Sole software developer for the Smart City Hackathon 2026, also in my third semester'],
       shots: [['img/work/idealab-home.jpg', 'The KCT AICTE IDEA Lab home page'], ['img/work/idealab-hackathon.jpg', 'The Smart City Hackathon 2026 page on the IDEA Lab website']],
       stack: 'UI/UX design · Front-end development · Back-end development · Admin dashboards · Maintenance',
       links: [['Visit the site', 'https://idealab.kct.ac.in/']]
@@ -376,8 +376,8 @@ window.DATA = {
   }),
 
   journey: [
-    ['Now', 'Web developer for the KCT IDEA Lab website', 'In my third semester I independently redesigned idealab.kct.ac.in, rebuilding its interface and application logic and adding new pages and features across the front end, back end and administrative dashboards. I continue to maintain the platform and provide its technical support.'],
-    ['2026', 'Smart City Hackathon 2026', 'Helped conduct the IDEA Lab and IEEE Smart Cities hackathon on local urban challenges, from 8 August to 13 October, as its sole software developer in my third semester, running the portal for problem statements, team registrations and submissions.'],
+    ['Now', 'Web developer for the KCT IDEA Lab website', 'While still in my third semester, I independently redesigned idealab.kct.ac.in, rebuilding its interface and application logic and adding new pages and features across the front end, back end and administrative dashboards. I continue to maintain the platform and provide its technical support.'],
+    ['2026', 'Smart City Hackathon 2026', 'Helped conduct the IDEA Lab and IEEE Smart Cities hackathon on local urban challenges, from 8 August to 13 October, as its sole software developer while in my third semester, running the portal for problem statements, team registrations and submissions.'],
     ['2026', 'Serene Mind AI and a sixth model', 'Fine-tuned Serene_ryuu_v1 to answer students calmly in English or Tanglish, with a safety judge on every reply, and shipped it in an offline wellness app.'],
     ['2026', 'Five fine-tuned models and TQQ Chatbox', 'Built datasets from every episode\'s subtitles plus hand-written chats, fine-tuned five Llama-3 8B models with QLoRA on Google Colab, and published them on Hugging Face inside an offline JavaFX app.'],
     ['2026', 'Firmware internship at Axiswin Technologies', 'Bare-metal firmware for an ARM Cortex-M4 intelligent battery monitor: RTOS tasks, PWM for electric vehicles, and GPIO, ADC, DAC and USART drivers.'],
