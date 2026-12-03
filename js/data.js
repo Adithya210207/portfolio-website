@@ -145,7 +145,7 @@ window.DATA = {
         title: "KCT IDEA Lab website (idealab.kct.ac.in) — redesign and development by Adithya V",
         desc: "The official website of the AICTE IDEA Lab at Kumaraguru College of Technology (KCT), Coimbatore. As a third-semester student, Adithya V independently redesigned the existing site, rebuilding its interface and application logic and adding new pages and features across the front end, back end and administrative dashboards.",
         about: [
-          "idealab.kct.ac.in is the official website of the AICTE IDEA Lab at Kumaraguru College of Technology, Coimbatore. In my third semester, I took ownership of the existing site, which offered a limited, largely static experience with few functional features.",
+          "idealab.kct.ac.in is the official website of the AICTE IDEA Lab at Kumaraguru College of Technology, Coimbatore. In my third semester, I began working on the existing site, which offered a limited, largely static experience with few functional features.",
           "Working independently, I redesigned the user interface, re-engineered the application logic and introduced new pages and a broad set of new features, developing across the full stack: the front end, the back end and the administrative dashboards. I continue to maintain the platform and provide its technical support.",
           "The platform's hackathon portal supported the Smart City Hackathon 2026, organised with IEEE Smart Cities from 8 August to 13 October, which I helped conduct, also in my third semester, as its sole software developer and technical support."
         ],
